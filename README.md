@@ -144,8 +144,8 @@ You need **Node.js 18+** and **npm**.
 
 ```bash
 # Clone the repository
-git clone https://github.com/natashaongiscoding/music-app.git
-cd music-app
+git clone https://github.com/Chakels007/NextSound.git
+cd nextsound
 
 # Install dependencies
 npm install
@@ -289,3 +289,4 @@ npm run preview
   <p>Built with ❤️ for music lovers everywhere</p>
   <p>Discover your next favorite track with NextSound</p>
 </div>
+

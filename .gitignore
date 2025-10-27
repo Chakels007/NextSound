@@ -15,6 +15,7 @@ dist-ssr
 .claude
 .cursor
 CLAUDE.md
+.cursorignore
  
 # Editor directories and files
 .vscode/*

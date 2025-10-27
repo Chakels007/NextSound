@@ -12,35 +12,46 @@
 
     --breakpoint-xs: 380px;
 
-    /* Modern Music App Color Palette */
-    --color-spotify-green: #1DB954;
-    --color-deep-dark: #121212;
+    /* NextWork Brand Color Palette */
+    --color-nextwork-paper: #F8F5F1;
+    --color-nextwork-leather: #1B1918;
+    --color-sand: #E5DCC7;
+    --color-plum: #965ECD;
+    --color-cornflower: #308DED;
+    --color-canary: #FEDD2D;
+    --color-pumpkin: #FA8A45;
+    --color-emerald: #12CCA6;
+    
+    /* Legacy colors for compatibility */
+    --color-spotify-green: #12CCA6;
+    --color-deep-dark: #1B1918;
     --color-card-dark: #1A1A1A;
     --color-hover-gray: #282828;
-    --color-accent-orange: #FF6B35;
-    --color-success-green: #1ED760;
-    --color-warning-amber: #FFA726;
+    --color-accent-orange: #FA8A45;
+    --color-success-green: #12CCA6;
+    --color-warning-amber: #FEDD2D;
     --color-text-primary: #FFFFFF;
     --color-text-secondary: #B3B3B3;
     --color-text-muted: #6B7280;
-
-    /* Legacy colors for compatibility */
-    --color-black: #121212;
+    --color-black: #1B1918;
     --text-color-light-gray: #B3B3B3;
     --text-color-primary: #FFFFFF;
     --text-color-sec-color: #E5E5E5;
     --text-color-nav-color: #9CA3AF;
 
-    /* Refined backgrounds */
-    --background-color-main-color: #FFFFFF;
-    --background-color-secondary-color: #F8FAFC;
-    --background-color-black-overlay: rgba(18, 18, 18, 0.8);
+    /* Background colors */
+    --background-color-main-color: #F8F5F1;
+    --background-color-secondary-color: #FFFFFF;
+    --background-color-black-overlay: rgba(27, 25, 24, 0.8);
 
-    /* Modern glows and shadows */
-    --shadow-spotify-glow: 0 0 20px rgb(29, 185, 84, 0.3);
-    --shadow-accent-glow: 0 0 24px rgb(255, 107, 53, 0.25);
+    /* Shadow effects */
+    --shadow-plum-glow: 0 0 20px rgb(150, 94, 205, 0.3);
+    --shadow-cornflower-glow: 0 0 24px rgb(48, 141, 237, 0.25);
+    --shadow-emerald-glow: 0 0 20px rgb(18, 204, 166, 0.3);
     --shadow-card-elevated: 0 8px 32px rgba(0, 0, 0, 0.12);
     --shadow-card-hover: 0 16px 48px rgba(0, 0, 0, 0.15);
+    --shadow-spotify-glow: 0 0 20px rgb(18, 204, 166, 0.3);
+    --shadow-accent-glow: 0 0 24px rgb(250, 138, 69, 0.25);
   }
 }
 
@@ -78,18 +89,18 @@ body {
 }
 
 .dark {
-  background-color: var(--color-deep-dark);
+  background-color: var(--color-nextwork-leather);
 }
 
 body {
   font-family: "Montserrat", sans-serif;
   overflow-x: hidden;
   overflow-y: scroll;
-  background-color: var(--background-color-main-color);
+  background-color: var(--color-nextwork-paper);
 }
 
 .dark body {
-  background-color: var(--color-deep-dark);
+  background-color: var(--color-nextwork-leather);
 }
 
 .no-scroll {
@@ -190,8 +201,8 @@ body {
 .header-bg--dark {
   background: linear-gradient(
     to bottom,
-    rgba(18, 18, 18, 0.95),
-    rgba(18, 18, 18, 0.9)
+    rgba(27, 25, 24, 0.95),
+    rgba(27, 25, 24, 0.9)
   );
   box-shadow: 0 4px 30px rgba(0, 0, 0, 0.3);
   backdrop-filter: blur(12px);
@@ -199,7 +210,7 @@ body {
 }
 
 .header-bg--light {
-  background: #fefefe;
+  background: #F8F5F1;
   -webkit-backdrop-filter: blur(30px);
   backdrop-filter: blur(30px);
   box-shadow: 0 4px 30px rgba(0, 0, 0, 0.075);

@@ -3,7 +3,9 @@ import { Card, CardContent } from './card';
 import {
   FaClock
 } from 'react-icons/fa';
+import { FiPlus } from 'react-icons/fi';
 import { ITrack } from '@/types';
+import { useQueueStore } from '@/store/queueStore';
 import { getImageUrl, cn } from '@/utils';
 
 interface TrackCardProps {
@@ -25,6 +27,12 @@ export const TrackCard: React.FC<TrackCardProps> = ({
 }) => {
   const [isHovered, setIsHovered] = useState(false);
   const [imageLoaded, setImageLoaded] = useState(false);
+  const { addToQueue } = useQueueStore();
+
+  const handleAddToQueue = (e: React.MouseEvent<HTMLButtonElement>) => {
+    e.stopPropagation();
+    addToQueue(track);
+  };
 
   const { poster_path, original_title: title, name, artist, album, duration } = track;
   const displayTitle = title || name || 'Unknown Track';
@@ -86,6 +94,20 @@ export const TrackCard: React.FC<TrackCardProps> = ({
             "absolute inset-0 bg-gradient-to-t from-black/70 via-black/30 to-transparent transition-opacity duration-300 rounded-lg",
             isHovered ? "opacity-100" : "opacity-0"
           )} />
+
+          {/* Add to Queue Button */}
+          <div className={cn(
+            "absolute top-2 right-2 transition-all duration-300",
+            isHovered ? "opacity-100 scale-100" : "opacity-0 scale-95"
+          )}>
+            <button
+              onClick={handleAddToQueue}
+              className="w-8 h-8 rounded-full bg-white hover:bg-gray-100 flex items-center justify-center transition-all duration-200 hover:scale-110 shadow-lg"
+              title="Add to queue"
+            >
+              <FiPlus className="w-4 h-4 text-gray-900" />
+            </button>
+          </div>
         </div>
 
         {/* Track information */}

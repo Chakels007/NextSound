@@ -112,7 +112,7 @@ export const MiniPlayer: React.FC<MiniPlayerProps> = ({
   if (isMinimized) {
     return (
       <div className={cn(
-        "fixed bottom-4 right-4 bg-white dark:bg-gray-900 rounded-full shadow-lg border border-gray-200 dark:border-gray-700 p-2 z-50 transition-all duration-300 hover:scale-105",
+        "fixed bottom-4 right-4 bg-white dark:bg-nextwork-leather rounded-full shadow-lg border border-sand dark:border-gray-700 p-2 z-50 transition-all duration-300 hover:scale-105",
         className
       )}>
         <div className="flex items-center space-x-2">
@@ -125,7 +125,7 @@ export const MiniPlayer: React.FC<MiniPlayerProps> = ({
             onClick={onTogglePlay}
             variant="ghost"
             size="icon"
-            className="flex items-center justify-center w-8 h-8 bg-blue-600 hover:bg-blue-700 text-white rounded-full transition-colors duration-200"
+            className="flex items-center justify-center w-8 h-8 bg-plum hover:bg-plum/90 text-white rounded-full transition-colors duration-200"
           >
             {isPlaying ? <FiPause className="w-4 h-4" /> : <FiPlay className="w-4 h-4 ml-0.5" />}
           </Button>
@@ -144,7 +144,7 @@ export const MiniPlayer: React.FC<MiniPlayerProps> = ({
 
   return (
     <div className={cn(
-      "fixed bottom-0 left-0 right-0 bg-white/95 dark:bg-gray-900/95 backdrop-blur-xl border-t border-gray-200 dark:border-gray-700 z-40 transition-all duration-300",
+      "fixed bottom-0 left-0 right-0 bg-white/95 dark:bg-nextwork-leather/95 backdrop-blur-xl border-t border-sand dark:border-gray-700 z-40 transition-all duration-300",
       className
     )}>
       {/* Progress bar - full width at top */}
@@ -154,10 +154,10 @@ export const MiniPlayer: React.FC<MiniPlayerProps> = ({
         onClick={handleProgressClick}
       >
         <div 
-          className="h-full bg-blue-600 transition-all duration-100 rounded-full relative group-hover:bg-blue-500"
+          className="h-full bg-plum transition-all duration-100 rounded-full relative group-hover:bg-plum/80"
           style={{ width: `${localProgress}%` }}
         >
-          <div className="absolute right-0 top-1/2 -translate-y-1/2 w-3 h-3 bg-blue-600 rounded-full opacity-0 group-hover:opacity-100 transition-opacity duration-200 -mr-1.5"></div>
+          <div className="absolute right-0 top-1/2 -translate-y-1/2 w-3 h-3 bg-plum rounded-full opacity-0 group-hover:opacity-100 transition-opacity duration-200 -mr-1.5"></div>
         </div>
       </div>
 
@@ -216,7 +216,7 @@ export const MiniPlayer: React.FC<MiniPlayerProps> = ({
             className={cn(
               "flex items-center justify-center w-8 h-8 rounded-full transition-all duration-200 hover:scale-110",
               isShuffled 
-                ? "text-blue-600 bg-blue-50 dark:bg-blue-900/20" 
+                ? "text-cornflower bg-cornflower/10 dark:bg-cornflower/20" 
                 : "text-gray-400 hover:text-gray-600 dark:text-gray-500 dark:hover:text-gray-300"
             )}
           >
@@ -238,7 +238,7 @@ export const MiniPlayer: React.FC<MiniPlayerProps> = ({
             onClick={onTogglePlay}
             variant="ghost"
             size="icon"
-            className="flex items-center justify-center w-12 h-12 bg-gray-900 hover:bg-black dark:bg-white dark:hover:bg-gray-100 text-white dark:text-gray-900 rounded-full shadow-lg transition-all duration-200 hover:scale-105"
+            className="flex items-center justify-center w-12 h-12 bg-plum hover:bg-plum/90 dark:bg-plum dark:hover:bg-plum/90 text-white rounded-full shadow-lg transition-all duration-200 hover:scale-105"
           >
             {isPlaying ? (
               <FiPause className="w-6 h-6" />
@@ -265,13 +265,13 @@ export const MiniPlayer: React.FC<MiniPlayerProps> = ({
             className={cn(
               "flex items-center justify-center w-8 h-8 rounded-full transition-all duration-200 hover:scale-110 relative",
               repeatMode !== 'off' 
-                ? "text-blue-600 bg-blue-50 dark:bg-blue-900/20" 
+                ? "text-cornflower bg-cornflower/10 dark:bg-cornflower/20" 
                 : "text-gray-400 hover:text-gray-600 dark:text-gray-500 dark:hover:text-gray-300"
             )}
           >
             <FiRepeat className="w-4 h-4" />
             {repeatMode === 'one' && (
-              <span className="absolute -top-1 -right-1 w-3 h-3 bg-blue-600 text-white text-xs rounded-full flex items-center justify-center font-bold">1</span>
+              <span className="absolute -top-1 -right-1 w-3 h-3 bg-cornflower text-white text-xs rounded-full flex items-center justify-center font-bold">1</span>
             )}
           </Button>
         </div>
@@ -309,11 +309,11 @@ export const MiniPlayer: React.FC<MiniPlayerProps> = ({
                   <div className="text-xs text-gray-500 dark:text-gray-400 mb-2">{volume}%</div>
                   <div className="flex-1 w-1 bg-gray-200 dark:bg-gray-600 rounded-full relative">
                     <div 
-                      className="w-full bg-blue-600 rounded-full absolute bottom-0"
+                      className="w-full bg-plum rounded-full absolute bottom-0"
                       style={{ height: `${volume}%` }}
                     />
                     <div 
-                      className="absolute w-3 h-3 bg-blue-600 rounded-full -ml-1 cursor-pointer"
+                      className="absolute w-3 h-3 bg-plum rounded-full -ml-1 cursor-pointer"
                       style={{ bottom: `${volume}%`, marginBottom: '-6px' }}
                     />
                   </div>

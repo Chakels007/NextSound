@@ -8,7 +8,7 @@ import { FiSearch } from "react-icons/fi";
 import throttle from "lodash.throttle";
 import { Button } from "react-aria-components";
 
-import { ThemeMenu, Logo } from "..";
+import { ThemeMenu, Logo, QueueToggle } from "..";
 import HeaderNavItem from "./HeaderNavItem";
 
 import { useGlobalContext } from "@/context/globalContext";
@@ -119,6 +119,9 @@ const Header = ({ onOpenSearch }: HeaderProps) => {
               ⌘K
             </kbd>
           </Button>
+
+          {/* Queue Toggle Button */}
+          <QueueToggle isNotFoundPage={isNotFoundPage} showBg={isActive} />
 
           <div className="button relative">
             <button

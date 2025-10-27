@@ -32,3 +32,6 @@ export {
   Section,
   DemoModeBadge,
 };
+
+export { default as QueueSidebar } from "./Queue";
+export { QueueToggle } from "./Queue/QueueToggle";
